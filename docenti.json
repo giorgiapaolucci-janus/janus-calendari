@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-11-18T08:29:41.794Z",
+  "aggiornato": "2026-12-02T09:56:10.898Z",
   "nomi": {
     "FV": "Federico Vani",
     "GC": "Giorgia Clementi",
@@ -1003,7 +1003,7 @@
       "turno": "Mattina",
       "anno": "4/5",
       "materia": "Scienze integrate",
-      "ind": "Classico / Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+      "ind": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
       "aula": 5,
       "note": "(+4)",
       "esercizi": false
@@ -1019,6 +1019,19 @@
       "ind": "Classico / Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
       "aula": 5,
       "note": "(+4)",
+      "esercizi": false
+    },
+    {
+      "id": "LJ20261202_CLASSICO_GRECO",
+      "doc": "LP",
+      "day": 3,
+      "hour": 11,
+      "turno": "Mattina",
+      "anno": "4/5",
+      "materia": "Greco",
+      "ind": "Classico",
+      "aula": 2,
+      "note": "",
       "esercizi": false
     },
     {
@@ -2084,6 +2097,19 @@
       "materia": "Lab matematica",
       "ind": "IPSEOA / Linguistico / Sportivo",
       "aula": 6,
+      "note": "",
+      "esercizi": false
+    },
+    {
+      "id": "LJ20261202_CLASSICO_LATINO",
+      "doc": "LP",
+      "day": 5,
+      "hour": 11,
+      "turno": "Mattina",
+      "anno": "4/5",
+      "materia": "Latino",
+      "ind": "Classico",
+      "aula": 2,
       "note": "",
       "esercizi": false
     },

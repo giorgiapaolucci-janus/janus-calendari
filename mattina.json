@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-11-18T08:29:41.794Z",
+  "aggiornato": "2026-12-02T09:56:10.898Z",
   "lezioni": [
     {
       "id": "L001",
@@ -2953,14 +2953,13 @@
       "end": "11:50",
       "subject": "SCIENZE INTEGRATE",
       "year": "4/5 ANNO",
-      "class": "Classico / Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+      "class": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
       "teacher": "Marianna Raia",
       "room": "AULA 5",
       "note": "(+4)",
       "zoomUrl": "https://us06web.zoom.us/j/85720114111?pwd=KKjlUDK3GkFPHMSX1DCpEysa56eYPO.1",
       "status": "scheduled",
       "tracks": [
-        "classico",
         "linguistico",
         "scientifico",
         "scienze-applicate",
@@ -3208,6 +3207,42 @@
       "status": "scheduled",
       "tracks": [
         "socio-sanitario"
+      ]
+    },
+    {
+      "id": "LJ20261202_CLASSICO_GRECO",
+      "weekday": 3,
+      "start": "11:00",
+      "end": "11:50",
+      "subject": "GRECO",
+      "year": "4/5 ANNO",
+      "class": "CLASSICO",
+      "teacher": "Luca Picarazzi",
+      "room": "AULA 2",
+      "note": "",
+      "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
+      "zoomPasscode": "517741",
+      "status": "scheduled",
+      "tracks": [
+        "classico"
+      ]
+    },
+    {
+      "id": "LJ20261202_CLASSICO_LATINO",
+      "weekday": 5,
+      "start": "11:00",
+      "end": "11:50",
+      "subject": "LATINO",
+      "year": "4/5 ANNO",
+      "class": "CLASSICO",
+      "teacher": "Luca Picarazzi",
+      "room": "AULA 2",
+      "note": "",
+      "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
+      "zoomPasscode": "517741",
+      "status": "scheduled",
+      "tracks": [
+        "classico"
       ]
     }
   ],
