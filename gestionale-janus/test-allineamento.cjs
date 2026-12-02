@@ -36,7 +36,7 @@ test('modifiche locali discordanti bloccano l’allineamento senza sovrascrivere
 test('archivio già esistente: backup, migrazione una sola volta e mantenimento del marcatore dopo i salvataggi',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'janus-migrazione-'));try{const old=previous();old.revision=12;fs.writeFileSync(path.join(dir,'stato.json'),JSON.stringify(old));const store=new Store(dir,path.join(__dirname,'importazione')),after=store.read();assert.equal(after.revision,13);assert.equal(after.allineamento.stato,'completato');assert.deepEqual(JSON.parse(fs.readFileSync(path.join(dir,'backup/stato-12.json'))),old);assert.equal(new Store(dir,path.join(__dirname,'importazione')).read().revision,13);const cols=structuredClone(after.collections);cols.proposte.push({id:'nuova',stato:'in attesa',azioni:[]});store.save(13,cols);assert.equal(new Store(dir,path.join(__dirname,'importazione')).read().revision,14);}finally{fs.rmSync(dir,{recursive:true,force:true});}
 });
-test('tutte le 247 lezioni esportate coincidono con i calendari pubblicati, inclusi link e passcode',()=>{
+test('tutte le lezioni esportate coincidono con i calendari pubblicati, inclusi link e passcode',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'janus-confronto-'));try{
  const state=snapshot(),file=path.join(dir,'collections.json');fs.writeFileSync(file,JSON.stringify(state.collections));cp.execFileSync(process.execPath,[path.join(__dirname,'app/studenti/genera-studenti.js'),file,dir],{stdio:'pipe'});
  const expected=require('./allineamento-verifica.json');for(const n of ['mattina','sera']){const d=JSON.parse(fs.readFileSync(path.join(dir,n+'.json')));assert.equal(d.lezioni.length,expected.conteggi[n]);assert.equal(crypto.createHash('sha256').update(JSON.stringify(canonical(d))).digest('hex'),expected.sha256[n]);assert.equal(new Set(d.lezioni.map(l=>l.id)).size,d.lezioni.length);}
@@ -46,4 +46,18 @@ test('tutte le 247 lezioni esportate coincidono con i calendari pubblicati, incl
  const {sheets}=require('./sheets.cjs');const payload=sheets(dir,state.collections,path.join(__dirname,'app'));const row=payload.sheets.Sera.find(r=>r[9]===meet.id);assert.equal(row[5],'');assert.equal(row[8],meet.zoomUrl);
  assert.ok(payload.sheets['Orari docenti'].some(r=>r[0]==='Marianna Raia'));assert.ok(payload.sheets['Turni docenti'].every(r=>r[0]!=='Alessandra Sbucafratta'));
  }finally{fs.rmSync(dir,{recursive:true,force:true});}
+});
+test('Classico 4/5: Greco sostituisce Scienze integrate e Latino condivide la sessione del venerdì senza duplicati',()=>{
+ const s=snapshot(),rows=lessons(s.collections),greek=rows.find(l=>l.id==='LJ20261202_CLASSICO_GRECO'),latin=rows.find(l=>l.id==='LJ20261202_CLASSICO_LATINO'),shared=rows.find(l=>l.id==='L127');
+ assert.deepEqual([greek.g,greek.h,greek.anno,greek.doc,greek.aula,greek.materia],[3,11,'4/5','lp','2','GRECO']);
+ assert.deepEqual([latin.g,latin.h,latin.anno,latin.doc,latin.aula,latin.materia],[5,11,'4/5','lp','2','LATINO']);
+ assert.deepEqual(greek.tracks,['classico']);assert.deepEqual(latin.tracks,['classico']);
+ assert.ok(!rows.find(l=>l.id==='LJ20261015_1').tracks.includes('classico'));assert.ok(rows.find(l=>l.id==='LJ20261015_2').tracks.includes('classico'));
+ assert.equal(shared.anno,'1/2');assert.equal(shared.ind,'Scienze umane');
+ // Confronto diretto con l'assegnazione della sessione condivisa e con l'accesso esplicito, non con URL nuovi.
+ assert.equal(latin.zoomUrl,greek.zoomUrl);assert.equal(latin.zoomPasscode,greek.zoomPasscode);assert.ok(latin.zoomUrl);
+ const active=engine(s.collections);
+ const current=rows.filter(l=>l.g===5&&l.h===11&&l.doc==='lp');assert.equal(current.length,2);assert.equal(new Set(current.map(l=>l.cal+'|'+l.g+'|'+l.h+'|'+l.doc+'|'+l.aula+'|'+l.materia)).size,1);
+ assert.equal(active.controlli().filter(i=>i.sev==='err').length,0);
+ assert.equal(new Set(rows.map(l=>l.id)).size,rows.length);
 });

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 10,
-  "updatedAt": "2026-11-18T08:29:41.783Z",
+  "revision": 11,
+  "updatedAt": "2026-12-02T09:56:10.889Z",
   "collections": {
     "assenze": [
       {
@@ -6060,6 +6060,106 @@
           "zoomUrl": "https://us06web.zoom.us/j/88256833884?pwd=yyDlyQZRG3t3wiGE8DFuqxVqlQXWaF.1",
           "zoomPasscode": "579497"
         }
+      },
+      {
+        "id": "allineamento_20261202_LJ20261015_1",
+        "batch": "allineamento_20261202",
+        "creata": "2026-12-02T09:56:10.883Z",
+        "lessonId": "LJ20261015_1",
+        "tipo": "set",
+        "motivo": "Classico 4/5: Greco mercoledì 11 al posto di Scienze integrate; Latino venerdì 11 con Luca Picarazzi Aula 2, 2 dicembre 2026",
+        "patch": {
+          "g": 3,
+          "h": 11,
+          "anno": "4/5",
+          "materia": "SCIENZE INTEGRATE",
+          "ind": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+          "doc": "mr",
+          "aula": "5",
+          "note": "(+4)",
+          "esercizi": false,
+          "zoomUrl": "https://us06web.zoom.us/j/85720114111?pwd=KKjlUDK3GkFPHMSX1DCpEysa56eYPO.1",
+          "zoomPasscode": "991407",
+          "class": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+          "tracks": [
+            "linguistico",
+            "scientifico",
+            "scienze-applicate",
+            "scienze-umane",
+            "sportivo"
+          ],
+          "affiancaA": []
+        },
+        "lezione": {
+          "g": 3,
+          "h": 11,
+          "anno": "4/5",
+          "materia": "SCIENZE INTEGRATE",
+          "ind": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+          "doc": "mr",
+          "aula": "5",
+          "note": "(+4)",
+          "esercizi": false,
+          "zoomUrl": "https://us06web.zoom.us/j/85720114111?pwd=KKjlUDK3GkFPHMSX1DCpEysa56eYPO.1",
+          "zoomPasscode": "991407",
+          "class": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+          "tracks": [
+            "linguistico",
+            "scientifico",
+            "scienze-applicate",
+            "scienze-umane",
+            "sportivo"
+          ],
+          "affiancaA": []
+        }
+      },
+      {
+        "id": "allineamento_20261202_LJ20261202_CLASSICO_GRECO",
+        "batch": "allineamento_20261202",
+        "creata": "2026-12-02T09:56:10.884Z",
+        "lessonId": "LJ20261202_CLASSICO_GRECO",
+        "tipo": "add",
+        "motivo": "Classico 4/5: Greco mercoledì 11 al posto di Scienze integrate; Latino venerdì 11 con Luca Picarazzi Aula 2, 2 dicembre 2026",
+        "lezione": {
+          "g": 3,
+          "h": 11,
+          "anno": "4/5",
+          "materia": "GRECO",
+          "ind": "CLASSICO",
+          "doc": "lp",
+          "aula": "2",
+          "note": "",
+          "class": "CLASSICO",
+          "tracks": [
+            "classico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
+          "zoomPasscode": "517741"
+        }
+      },
+      {
+        "id": "allineamento_20261202_LJ20261202_CLASSICO_LATINO",
+        "batch": "allineamento_20261202",
+        "creata": "2026-12-02T09:56:10.885Z",
+        "lessonId": "LJ20261202_CLASSICO_LATINO",
+        "tipo": "add",
+        "motivo": "Classico 4/5: Greco mercoledì 11 al posto di Scienze integrate; Latino venerdì 11 con Luca Picarazzi Aula 2, 2 dicembre 2026",
+        "lezione": {
+          "g": 5,
+          "h": 11,
+          "anno": "4/5",
+          "materia": "LATINO",
+          "ind": "CLASSICO",
+          "doc": "lp",
+          "aula": "2",
+          "note": "",
+          "class": "CLASSICO",
+          "tracks": [
+            "classico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
+          "zoomPasscode": "517741"
+        }
       }
     ],
     "proposte": [
@@ -6682,9 +6782,9 @@
     "docenti": []
   },
   "allineamento": {
-    "id": "allineamento_20261118",
+    "id": "allineamento_20261202",
     "stato": "completato",
-    "modifiche": 2,
+    "modifiche": 3,
     "conflitti": []
   }
 }

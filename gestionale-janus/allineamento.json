@@ -1,7 +1,7 @@
 {
-  "id": "allineamento_20261118",
+  "id": "allineamento_20261202",
   "baseCommit": "cebb87aa11127fa1e721a08760efd75810bed975",
-  "source": "Socio sanitario 3/4 mercoledì 10:00: Igiene/Metodologie Beatrice Lungu Aula 6 al posto di Scienze integrate, 18 novembre 2026",
+  "source": "Classico 4/5: Greco mercoledì 11 al posto di Scienze integrate; Latino venerdì 11 con Luca Picarazzi Aula 2, 2 dicembre 2026",
   "actions": [
     {
       "lessonId": "L064",
@@ -5866,6 +5866,28 @@
         "h": 11,
         "anno": "4/5",
         "materia": "SCIENZE INTEGRATE",
+        "ind": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+        "doc": "mr",
+        "aula": "5",
+        "note": "(+4)",
+        "esercizi": false,
+        "zoomUrl": "https://us06web.zoom.us/j/85720114111?pwd=KKjlUDK3GkFPHMSX1DCpEysa56eYPO.1",
+        "zoomPasscode": "991407",
+        "class": "Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
+        "tracks": [
+          "linguistico",
+          "scientifico",
+          "scienze-applicate",
+          "scienze-umane",
+          "sportivo"
+        ],
+        "affiancaA": []
+      },
+      "acceptedBefore": {
+        "g": 3,
+        "h": 11,
+        "anno": "4/5",
+        "materia": "SCIENZE INTEGRATE",
         "ind": "Classico / Linguistico / Scientifico / Scienze applicate / Scienze umane / Sportivo",
         "doc": "mr",
         "aula": "5",
@@ -8586,6 +8608,46 @@
         ],
         "zoomUrl": "https://us06web.zoom.us/j/88256833884?pwd=yyDlyQZRG3t3wiGE8DFuqxVqlQXWaF.1",
         "zoomPasscode": "579497"
+      }
+    },
+    {
+      "lessonId": "LJ20261202_CLASSICO_GRECO",
+      "tipo": "add",
+      "lezione": {
+        "g": 3,
+        "h": 11,
+        "anno": "4/5",
+        "materia": "GRECO",
+        "ind": "CLASSICO",
+        "doc": "lp",
+        "aula": "2",
+        "note": "",
+        "class": "CLASSICO",
+        "tracks": [
+          "classico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
+        "zoomPasscode": "517741"
+      }
+    },
+    {
+      "lessonId": "LJ20261202_CLASSICO_LATINO",
+      "tipo": "add",
+      "lezione": {
+        "g": 5,
+        "h": 11,
+        "anno": "4/5",
+        "materia": "LATINO",
+        "ind": "CLASSICO",
+        "doc": "lp",
+        "aula": "2",
+        "note": "",
+        "class": "CLASSICO",
+        "tracks": [
+          "classico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
+        "zoomPasscode": "517741"
       }
     }
   ]
