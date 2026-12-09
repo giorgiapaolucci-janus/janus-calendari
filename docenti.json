@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-02T09:56:10.898Z",
+  "aggiornato": "2026-12-09T09:05:50.388Z",
   "nomi": {
     "FV": "Federico Vani",
     "GC": "Giorgia Clementi",
@@ -2311,6 +2311,19 @@
       "esercizi": false
     },
     {
+      "id": "SJ20261209_LINGUISTICO_23_1_17",
+      "doc": "ED",
+      "day": 1,
+      "hour": 17,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Francese",
+      "ind": "Linguistico",
+      "aula": 5,
+      "note": "",
+      "esercizi": false
+    },
+    {
       "id": "S007",
       "doc": "AA",
       "day": 1,
@@ -2350,6 +2363,19 @@
       "esercizi": false
     },
     {
+      "id": "SJ20261209_LINGUISTICO_23_1_18",
+      "doc": "AA",
+      "day": 1,
+      "hour": 18,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Italiano",
+      "ind": "Linguistico",
+      "aula": 4,
+      "note": "",
+      "esercizi": false
+    },
+    {
       "id": "S010",
       "doc": "ED",
       "day": 1,
@@ -2385,6 +2411,19 @@
       "materia": "Italiano",
       "ind": "Tutti gli indirizzi",
       "aula": 4,
+      "note": "",
+      "esercizi": false
+    },
+    {
+      "id": "SJ20261209_LINGUISTICO_23_1_19",
+      "doc": "ED",
+      "day": 1,
+      "hour": 19,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Inglese",
+      "ind": "Linguistico",
+      "aula": 5,
       "note": "",
       "esercizi": false
     },
@@ -2636,6 +2675,19 @@
       "esercizi": false
     },
     {
+      "id": "SJ20261209_LINGUISTICO_23_2_19",
+      "doc": "GL",
+      "day": 2,
+      "hour": 19,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Matematica",
+      "ind": "Linguistico",
+      "aula": 6,
+      "note": "",
+      "esercizi": false
+    },
+    {
       "id": "S032",
       "doc": "GL",
       "day": 2,
@@ -2714,6 +2766,20 @@
       "esercizi": false
     },
     {
+      "id": "SJ20261209_LINGUISTICO_23_3_17",
+      "doc": "LP",
+      "day": 3,
+      "hour": 17,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Storia dell'arte / Filosofia",
+      "ind": "Linguistico",
+      "aula": 2,
+      "note": "",
+      "esercizi": false,
+      "end": "18:00"
+    },
+    {
       "id": "S038",
       "doc": "AA",
       "day": 3,
@@ -2749,6 +2815,19 @@
       "materia": "Inglese",
       "ind": "Tutti gli indirizzi",
       "aula": 5,
+      "note": "",
+      "esercizi": false
+    },
+    {
+      "id": "SJ20261209_LINGUISTICO_23_3_18",
+      "doc": "AA",
+      "day": 3,
+      "hour": 18,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Storia",
+      "ind": "Linguistico",
+      "aula": 4,
       "note": "",
       "esercizi": false
     },
@@ -3091,6 +3170,19 @@
       "esercizi": false
     },
     {
+      "id": "SJ20261209_LINGUISTICO_23_5_17",
+      "doc": "AA",
+      "day": 5,
+      "hour": 17,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Latino",
+      "ind": "Linguistico",
+      "aula": 4,
+      "note": "",
+      "esercizi": false
+    },
+    {
       "id": "S064",
       "doc": "AA",
       "day": 5,
@@ -3156,6 +3248,19 @@
       "esercizi": false
     },
     {
+      "id": "SJ20261209_LINGUISTICO_23_5_18",
+      "doc": "MB",
+      "day": 5,
+      "hour": 18,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Spagnolo",
+      "ind": "Linguistico",
+      "aula": 3,
+      "note": "",
+      "esercizi": false
+    },
+    {
       "id": "S068",
       "doc": "MB",
       "day": 5,
@@ -3191,6 +3296,19 @@
       "materia": "Storia",
       "ind": "Tutti gli indirizzi",
       "aula": 4,
+      "note": "",
+      "esercizi": false
+    },
+    {
+      "id": "SJ20261209_LINGUISTICO_23_5_19",
+      "doc": "MR",
+      "day": 5,
+      "hour": 19,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Scienze",
+      "ind": "Linguistico",
+      "aula": 5,
       "note": "",
       "esercizi": false
     },
@@ -3243,6 +3361,19 @@
       "materia": "Storia",
       "ind": "Tutti gli indirizzi",
       "aula": 4,
+      "note": "",
+      "esercizi": false
+    },
+    {
+      "id": "SJ20261209_LINGUISTICO_23_5_20",
+      "doc": "MR",
+      "day": 5,
+      "hour": 20,
+      "turno": "Sera",
+      "anno": "2/3",
+      "materia": "Fisica",
+      "ind": "Linguistico",
+      "aula": 5,
       "note": "",
       "esercizi": false
     }
