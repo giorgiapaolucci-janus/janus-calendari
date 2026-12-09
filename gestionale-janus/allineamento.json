@@ -1,7 +1,7 @@
 {
-  "id": "allineamento_20261202",
+  "id": "allineamento_20261209",
   "baseCommit": "cebb87aa11127fa1e721a08760efd75810bed975",
-  "source": "Classico 4/5: Greco mercoledì 11 al posto di Scienze integrate; Latino venerdì 11 con Luca Picarazzi Aula 2, 2 dicembre 2026",
+  "source": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
   "actions": [
     {
       "lessonId": "L064",
@@ -8648,6 +8648,207 @@
         ],
         "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
         "zoomPasscode": "517741"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_1_17",
+      "tipo": "add",
+      "lezione": {
+        "g": 1,
+        "h": 17,
+        "anno": "2/3",
+        "materia": "FRANCESE",
+        "ind": "LINGUISTICO",
+        "doc": "ed",
+        "aula": "5",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/88037158316?pwd=MbRtdG4OEn3YdC9ix3EWabKxJiQGoU.1",
+        "zoomPasscode": "140585"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_1_18",
+      "tipo": "add",
+      "lezione": {
+        "g": 1,
+        "h": 18,
+        "anno": "2/3",
+        "materia": "ITALIANO",
+        "ind": "LINGUISTICO",
+        "doc": "aa",
+        "aula": "4",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/82305647110?pwd=6Yjv5oyunDlOHc4bz8IdL6C5dqooDR.1",
+        "zoomPasscode": "120431"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_1_19",
+      "tipo": "add",
+      "lezione": {
+        "g": 1,
+        "h": 19,
+        "anno": "2/3",
+        "materia": "INGLESE",
+        "ind": "LINGUISTICO",
+        "doc": "ed",
+        "aula": "5",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/81403969941?pwd=K8HTkmtbRoO3JGH3PK8lbBupkmy82a.1",
+        "zoomPasscode": "680190"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_2_19",
+      "tipo": "add",
+      "lezione": {
+        "g": 2,
+        "h": 19,
+        "anno": "2/3",
+        "materia": "MATEMATICA",
+        "ind": "LINGUISTICO",
+        "doc": "gl",
+        "aula": "6",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/88925192676?pwd=EBgU5GwttDJ64puqkh3AanoU6ZsqbD.1",
+        "zoomPasscode": "246927"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_3_17",
+      "tipo": "add",
+      "lezione": {
+        "g": 3,
+        "h": 17,
+        "anno": "2/3",
+        "materia": "STORIA DELL’ARTE / FILOSOFIA",
+        "ind": "LINGUISTICO",
+        "doc": "lp",
+        "aula": "2",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/83170304877?pwd=bpGf3l212xfS0EkXn2Dtruc3PtCIqy.1",
+        "zoomPasscode": "356111",
+        "end": "18:00"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_3_18",
+      "tipo": "add",
+      "lezione": {
+        "g": 3,
+        "h": 18,
+        "anno": "2/3",
+        "materia": "STORIA",
+        "ind": "LINGUISTICO",
+        "doc": "aa",
+        "aula": "4",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/82305647110?pwd=6Yjv5oyunDlOHc4bz8IdL6C5dqooDR.1",
+        "zoomPasscode": "120431"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_5_17",
+      "tipo": "add",
+      "lezione": {
+        "g": 5,
+        "h": 17,
+        "anno": "2/3",
+        "materia": "LATINO",
+        "ind": "LINGUISTICO",
+        "doc": "aa",
+        "aula": "4",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/87303145307?pwd=jeGlECD5OS2y4IpUuvzZJSWa4BEyeZ.1",
+        "zoomPasscode": "729635"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_5_18",
+      "tipo": "add",
+      "lezione": {
+        "g": 5,
+        "h": 18,
+        "anno": "2/3",
+        "materia": "SPAGNOLO",
+        "ind": "LINGUISTICO",
+        "doc": "mb",
+        "aula": "3",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/87132662648?pwd=Cjth7v3zObtQpKSy0HNUPGqSt98stR.1",
+        "zoomPasscode": "677493"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_5_19",
+      "tipo": "add",
+      "lezione": {
+        "g": 5,
+        "h": 19,
+        "anno": "2/3",
+        "materia": "SCIENZE",
+        "ind": "LINGUISTICO",
+        "doc": "mr",
+        "aula": "5",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/81403969941?pwd=K8HTkmtbRoO3JGH3PK8lbBupkmy82a.1",
+        "zoomPasscode": "680190"
+      }
+    },
+    {
+      "lessonId": "SJ20261209_LINGUISTICO_23_5_20",
+      "tipo": "add",
+      "lezione": {
+        "g": 5,
+        "h": 20,
+        "anno": "2/3",
+        "materia": "FISICA",
+        "ind": "LINGUISTICO",
+        "doc": "mr",
+        "aula": "5",
+        "note": "",
+        "class": "SERALE",
+        "tracks": [
+          "linguistico"
+        ],
+        "zoomUrl": "https://us06web.zoom.us/j/82025847999?pwd=L1Xjo1nNbawBlDwFpJEz12rZEXugCb.1",
+        "zoomPasscode": "69921"
       }
     }
   ]

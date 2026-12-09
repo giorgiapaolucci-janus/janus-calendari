@@ -38,6 +38,7 @@ function applica(nome, cal) {
       const l = per.get(id), p = m.patch || {};
       if (p.g != null) l.weekday = p.g;
       if (p.h != null) { l.start = hh(p.h); l.end = hf(p.h); }
+      if (p.end !== undefined) l.end = p.end || hf(p.h == null ? Number(l.start.slice(0,2)) : p.h);
       if (p.doc !== undefined) l.teacher = p.doc ? X.nomeD(p.doc) : '';
       if (p.aula !== undefined) { l.room = aulaTxt(p.aula); l.zoomUrl = zoomPerAula[l.room] || l.zoomUrl || ''; }
       if (p.materia) l.subject = p.materia;
@@ -49,7 +50,7 @@ function applica(nome, cal) {
       nPerm++;
     } else if (m.tipo === 'add' && m.lezione) {
       const z = m.lezione;
-      const n = { id, weekday: z.g, start: hh(z.h), end: hf(z.h), subject: z.materia, year: /ANNO/i.test(z.anno) ? z.anno : z.anno + ' ANNO', class: cal === 'S' ? 'SERALE' : (z.ind || 'PER TUTTI'), teacher: z.doc ? X.nomeD(z.doc) : '', room: aulaTxt(z.aula), note: z.note || '', zoomUrl: zoomPerAula[aulaTxt(z.aula)] || '', status: 'scheduled' };
+      const n = { id, weekday: z.g, start: hh(z.h), end: z.end || hf(z.h), subject: z.materia, year: /ANNO/i.test(z.anno) ? z.anno : z.anno + ' ANNO', class: cal === 'S' ? 'SERALE' : (z.ind || 'PER TUTTI'), teacher: z.doc ? X.nomeD(z.doc) : '', room: aulaTxt(z.aula), note: z.note || '', zoomUrl: zoomPerAula[aulaTxt(z.aula)] || '', status: 'scheduled' };
       if (z.tracks !== undefined) n.tracks = z.tracks.slice();
       if (z.affiancaA !== undefined) n.affiancaA = z.affiancaA.slice();
       for (const key of ['zoomUrl','zoomPasscode','esercizi','class']) if (z[key] !== undefined) n[key] = z[key];
@@ -89,7 +90,7 @@ function fmtMat(m) {
   return X.disc(m).map(d => MAT[d] || d.charAt(0).toUpperCase() + d.slice(1)).join(' / ');
 }
 function docenti() {
-  const righe = X.lezioni().filter(l => l.doc).map(l => ({ id: l.id, doc: l.doc.toUpperCase(), day: l.g, hour: l.h, turno: l.cal === 'S' ? 'Sera' : 'Mattina', anno: l.anno, materia: fmtMat(l.materia), ind: fmtInd(l.ind), aula: l.aula ? +l.aula : 0, note: (l.casa ? '' : (l.note || '')).trim(), esercizi: !!l.casa }));
+  const righe = X.lezioni().filter(l => l.doc).map(l => ({ id: l.id, doc: l.doc.toUpperCase(), day: l.g, hour: l.h, turno: l.cal === 'S' ? 'Sera' : 'Mattina', anno: l.anno, materia: fmtMat(l.materia), ind: fmtInd(l.ind), aula: l.aula ? +l.aula : 0, note: (l.casa ? '' : (l.note || '')).trim(), esercizi: !!l.casa, ...(l.end ? {end:l.end} : {}) }));
   righe.sort((a, b) => a.day - b.day || a.hour - b.hour);
   const nomi = {}; X.DOCENTI.forEach(d => { nomi[d.id.toUpperCase()] = d.nome; });
   // sostituzioni approvate e assenze scoperte, per data: { "2026-11-18": { "L063": "BL", "L070": "" } }  ("" = nessun sostituto)

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 11,
-  "updatedAt": "2026-12-02T09:56:10.889Z",
+  "revision": 12,
+  "updatedAt": "2026-12-09T09:04:56.707Z",
   "collections": {
     "assenze": [
       {
@@ -6160,6 +6160,247 @@
           "zoomUrl": "https://us06web.zoom.us/j/84104210082?pwd=JaJWaNMufsjxOO6ZagyIGMWjXxKp7w.1",
           "zoomPasscode": "517741"
         }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_1_17",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.704Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_1_17",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 1,
+          "h": 17,
+          "anno": "2/3",
+          "materia": "FRANCESE",
+          "ind": "LINGUISTICO",
+          "doc": "ed",
+          "aula": "5",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/88037158316?pwd=MbRtdG4OEn3YdC9ix3EWabKxJiQGoU.1",
+          "zoomPasscode": "140585"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_1_18",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.705Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_1_18",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 1,
+          "h": 18,
+          "anno": "2/3",
+          "materia": "ITALIANO",
+          "ind": "LINGUISTICO",
+          "doc": "aa",
+          "aula": "4",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/82305647110?pwd=6Yjv5oyunDlOHc4bz8IdL6C5dqooDR.1",
+          "zoomPasscode": "120431"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_1_19",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.706Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_1_19",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 1,
+          "h": 19,
+          "anno": "2/3",
+          "materia": "INGLESE",
+          "ind": "LINGUISTICO",
+          "doc": "ed",
+          "aula": "5",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/81403969941?pwd=K8HTkmtbRoO3JGH3PK8lbBupkmy82a.1",
+          "zoomPasscode": "680190"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_2_19",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.707Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_2_19",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 2,
+          "h": 19,
+          "anno": "2/3",
+          "materia": "MATEMATICA",
+          "ind": "LINGUISTICO",
+          "doc": "gl",
+          "aula": "6",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/88925192676?pwd=EBgU5GwttDJ64puqkh3AanoU6ZsqbD.1",
+          "zoomPasscode": "246927"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_3_17",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.708Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_3_17",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 3,
+          "h": 17,
+          "anno": "2/3",
+          "materia": "STORIA DELL’ARTE / FILOSOFIA",
+          "ind": "LINGUISTICO",
+          "doc": "lp",
+          "aula": "2",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/83170304877?pwd=bpGf3l212xfS0EkXn2Dtruc3PtCIqy.1",
+          "zoomPasscode": "356111",
+          "end": "18:00"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_3_18",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.709Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_3_18",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 3,
+          "h": 18,
+          "anno": "2/3",
+          "materia": "STORIA",
+          "ind": "LINGUISTICO",
+          "doc": "aa",
+          "aula": "4",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/82305647110?pwd=6Yjv5oyunDlOHc4bz8IdL6C5dqooDR.1",
+          "zoomPasscode": "120431"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_5_17",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.710Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_5_17",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 5,
+          "h": 17,
+          "anno": "2/3",
+          "materia": "LATINO",
+          "ind": "LINGUISTICO",
+          "doc": "aa",
+          "aula": "4",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/87303145307?pwd=jeGlECD5OS2y4IpUuvzZJSWa4BEyeZ.1",
+          "zoomPasscode": "729635"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_5_18",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.711Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_5_18",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 5,
+          "h": 18,
+          "anno": "2/3",
+          "materia": "SPAGNOLO",
+          "ind": "LINGUISTICO",
+          "doc": "mb",
+          "aula": "3",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/87132662648?pwd=Cjth7v3zObtQpKSy0HNUPGqSt98stR.1",
+          "zoomPasscode": "677493"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_5_19",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.712Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_5_19",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 5,
+          "h": 19,
+          "anno": "2/3",
+          "materia": "SCIENZE",
+          "ind": "LINGUISTICO",
+          "doc": "mr",
+          "aula": "5",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/81403969941?pwd=K8HTkmtbRoO3JGH3PK8lbBupkmy82a.1",
+          "zoomPasscode": "680190"
+        }
+      },
+      {
+        "id": "allineamento_20261209_SJ20261209_LINGUISTICO_23_5_20",
+        "batch": "allineamento_20261209",
+        "creata": "2026-12-09T09:04:56.713Z",
+        "lessonId": "SJ20261209_LINGUISTICO_23_5_20",
+        "tipo": "add",
+        "motivo": "Academy serale: classe 2/3 Liceo Linguistico, dieci assegnazioni richieste il 9 dicembre 2026",
+        "lezione": {
+          "g": 5,
+          "h": 20,
+          "anno": "2/3",
+          "materia": "FISICA",
+          "ind": "LINGUISTICO",
+          "doc": "mr",
+          "aula": "5",
+          "note": "",
+          "class": "SERALE",
+          "tracks": [
+            "linguistico"
+          ],
+          "zoomUrl": "https://us06web.zoom.us/j/82025847999?pwd=L1Xjo1nNbawBlDwFpJEz12rZEXugCb.1",
+          "zoomPasscode": "69921"
+        }
       }
     ],
     "proposte": [
@@ -6782,9 +7023,9 @@
     "docenti": []
   },
   "allineamento": {
-    "id": "allineamento_20261202",
+    "id": "allineamento_20261209",
     "stato": "completato",
-    "modifiche": 3,
+    "modifiche": 10,
     "conflitti": []
   }
 }

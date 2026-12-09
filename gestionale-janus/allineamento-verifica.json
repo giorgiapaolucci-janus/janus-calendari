@@ -1,11 +1,11 @@
 {
-  "data": "2026-12-02",
+  "data": "2026-12-09",
   "conteggi": {
     "mattina": 170,
-    "sera": 79
+    "sera": 89
   },
   "sha256": {
     "mattina": "5745a86622defa178836753d1848921208f68cef6551c6a16b9582d5dfd67e6f",
-    "sera": "6339dc8948f0735420b34642ab7da16b0dcaf59068aadb2db5341da88bdd19b5"
+    "sera": "aaf86e6876f8ee09e2f2a021981c2cbfba149682ac68e6e9651b8a18c3af0411"
   }
 }

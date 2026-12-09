@@ -4,6 +4,22 @@ const snapshot=()=>JSON.parse(fs.readFileSync(path.join(__dirname,'dati/calendar
 function previous(){const s=snapshot();delete s.allineamento;s.collections.mods=s.collections.mods.filter(m=>m.batch!==plan.id);return s;}
 function engine(collections){const ctx=vm.createContext({console,document:{addEventListener(){}}});vm.runInContext(['data.js','rules.js','engine.js','app.js'].map(f=>fs.readFileSync(path.join(__dirname,'app',f),'utf8')).join('\n')+'\nthis.X={ST,bump,lezioni,DOCENTI,DOC,controlli,pCal,U};',ctx);Object.assign(ctx.X.ST,{mods:collections.mods,assenze:collections.assenze,sost:collections.sost,regole:collections.regole,docOv:Object.fromEntries(collections.docenti.map(d=>[d.id,d]))});ctx.X.bump();return ctx.X;}
 const canonical=d=>d.lezioni.map(l=>({id:l.id,weekday:l.weekday,start:l.start,end:l.end,subject:l.subject,year:l.year,class:l.class,teacher:l.teacher,room:l.room,note:l.note||'',tracks:l.tracks||null,affiancaA:l.affiancaA||[],esercizi:!!l.esercizi,zoomUrl:l.zoomUrl||'',zoomPasscode:l.zoomPasscode||''})).sort((a,b)=>a.id.localeCompare(b.id));
+test('Academy Linguistico 2/3: dieci lezioni, sessioni condivise e termine esplicito alle 18:00',()=>{
+ const s=snapshot(),rows=lessons(s.collections),newRows=rows.filter(l=>l.anno==='2/3');
+ assert.equal(newRows.length,10);assert.ok(newRows.every(l=>l.cal==='S'&&l.ind==='LINGUISTICO'&&l.tracks.length===1&&l.tracks[0]==='linguistico'));
+ const expected=[[1,17,'ed','5'],[1,18,'aa','4'],[1,19,'ed','5'],[2,19,'gl','6'],[3,17,'lp','2'],[3,18,'aa','4'],[5,17,'aa','4'],[5,18,'mb','3'],[5,19,'mr','5'],[5,20,'mr','5']];
+ assert.deepEqual(newRows.map(l=>[l.g,l.h,l.doc,l.aula]),expected);
+ const art=newRows.find(l=>l.g===3&&l.h===17);assert.equal(art.end,'18:00');assert.match(art.materia,/STORIA DELL.*ARTE.*FILOSOFIA/);
+ const access=require('../accessi-zoom.cjs').tabella;
+ for(const l of newRows){const a=access['AULA '+l.aula+'|'+l.h+':00'];assert.ok(l.zoomUrl===a.link&&l.zoomPasscode===a.passcode,'Accesso aula/orario corretto');}
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'janus-academy-'));
+ try{fs.writeFileSync(path.join(dir,'state.json'),JSON.stringify(s.collections));cp.execFileSync(process.execPath,[path.join(__dirname,'app/studenti/genera-studenti.js'),path.join(dir,'state.json'),dir]);
+ const students=JSON.parse(fs.readFileSync(path.join(dir,'sera.json'))),teachers=JSON.parse(fs.readFileSync(path.join(dir,'docenti.json')));
+ assert.equal(students.lezioni.filter(l=>l.year==='2/3 ANNO').length,10);assert.equal(students.lezioni.find(l=>l.id===art.id).end,'18:00');assert.equal(teachers.serale.find(l=>l.id===art.id).end,'18:00');
+ for(const l of newRows)assert.equal(teachers.serale.filter(t=>t.id===l.id).length,1);
+ }finally{fs.rmSync(dir,{recursive:true,force:true});}
+ assert.equal(engine(s.collections).controlli().filter(i=>i.sev==='err').length,0);
+});
 test('LES 1/2: Economia politica e doppie scelte con accessi delle sessioni esistenti',()=>{
  const s=snapshot(),rows=lessons(s.collections),row=id=>rows.find(l=>l.id===id);
  assert.equal(row('A017'),undefined);assert.ok(row('L052').tracks.includes('les'));assert.equal(row('L052').doc,'lc');assert.equal(row('L052').aula,'7');

@@ -10,7 +10,7 @@ const i0 = app.indexOf('  var NOMI = {'), i1 = app.indexOf("  var GIORNI = ");
 app = app.slice(0, i0) + "  var D = window.JANUS_DOCENTI;\n  var NOMI = D.nomi;\n" + app.slice(i1);
 const j0 = app.indexOf('  /* Riga: [docente'), j1 = app.indexOf('  var FAM = [');
 app = app.slice(0, j0) + `  /* Riga: [docente, giorno 1-5, ora di inizio, anno, materia, indirizzi, aula (0 = nessuna), note] */
-  function riga(r) { return [r.doc, r.day, r.hour, r.anno, r.materia, r.ind, r.aula, r.esercizi ? CASA : (r.note || undefined), r.id]; }
+  function riga(r) { return [r.doc, r.day, r.hour, r.anno, r.materia, r.ind, r.aula, r.esercizi ? CASA : (r.note || undefined), r.id, r.end]; }
   var DIURNO = D.diurno.map(riga);
   var SERALE = D.serale.map(riga);
 
@@ -31,9 +31,9 @@ app = app.slice(0, app.indexOf('  /* Unisce le righe')) + `
     var mp = SOST[dIso] || {}, gr = {}, out = [];
     function add(doc, x, tag, kind) {
       var r = x.r;
-      var k = [x.turno, doc, r[2], r[4], r[6], kind].join('|');
+      var k = [x.turno, doc, r[2], r[4], r[6], r[9] || '', kind].join('|');
       var l = gr[k];
-      if (!l) { l = gr[k] = { doc: doc, day: day, hour: r[2], turno: x.turno, subject: r[4], aula: r[6], classi: [], note: [], tag: tag, kind: kind }; out.push(l); }
+      if (!l) { l = gr[k] = { doc: doc, day: day, hour: r[2], end: r[9], turno: x.turno, subject: r[4], aula: r[6], classi: [], note: [], tag: tag, kind: kind }; out.push(l); }
       if (!l.classi.some(function (c) { return c.anno === r[3] && c.ind === r[5]; })) l.classi.push({ anno: r[3], ind: r[5] });
       if (r[7] && r[7] !== CASA && l.note.indexOf(r[7]) < 0) l.note.push(r[7]);
       if (r[7] === CASA) l.casa = true;
@@ -65,7 +65,7 @@ app = app.slice(0, app.indexOf('  /* Unisce le righe')) + `
   function card(l) {
     var c = el('article', 'card f-' + famiglia(l.subject) + (l.kind ? ' is-' + l.kind : ''));
     if (l.tag) c.appendChild(el('div', 'tag', l.tag));
-    c.appendChild(el('div', 'time', pad(l.hour) + ':00 – ' + pad(l.hour) + ':50'));
+    c.appendChild(el('div', 'time', pad(l.hour) + ':00 – ' + (l.end || pad(l.hour) + ':50')));
     c.appendChild(el('h3', 'subject', l.subject));
     c.appendChild(el('span', 'aula' + (l.aula ? '' : ' is-home'), l.aula ? 'Aula ' + l.aula : 'Esercizi'));
     var perInd = {}, ordine = [];

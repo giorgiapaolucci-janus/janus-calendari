@@ -24,7 +24,7 @@ const DOCENTI = [
   { id: 'aa', nome: 'Alessandra Albano', breve: 'Alessandra', aule: ['4', '6'], cal: 'MS', sera: true, mat: ['italiano', 'storia', 'geostoria', 'latino', 'epica/antologia', "storia dell'arte", 'lab italiano'] },
   { id: 'sm', nome: 'Salvatore Martello', breve: 'Salvatore', aule: ['1'], cal: 'S', sera: true, mat: ['informatica', 'tpsi e sistemi e reti'] },
   { id: 'ft', nome: 'Fabio Trerè', breve: 'Fabio', aule: ['2'], cal: 'S', sera: true, mat: ['matematica'] },
-  { id: 'mr', nome: 'Marianna Raia', breve: 'Marianna', aule: ['5'], cal: 'MS', sera: true, mat: ['scienze', 'scienze integrate'] },
+  { id: 'mr', nome: 'Marianna Raia', breve: 'Marianna', aule: ['5'], cal: 'MS', sera: true, mat: ['scienze', 'scienze integrate', 'fisica'] },
   { id: 'sz', nome: 'Sara Mazza', breve: 'Sara', aule: ['7'], cal: 'S', sera: true, mat: ['economia aziendale', 'dta'] }
 ];
 
